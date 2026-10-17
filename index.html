@@ -4,13 +4,25 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="es">
 
 <head>
-	<title>Portafolio Diego Fernando Mariño Cruz</title>
+	<title>Diego Fernando Mariño Cruz | Desarrollador Full Stack</title>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="description"
+		content="Portafolio de Diego Fernando Mariño Cruz, desarrollador Full Stack en Santiago de Chile. Proyectos con Vue.js, Python/Django, JavaScript, Bootstrap y TailwindCSS." />
+	<meta name="author" content="Diego Fernando Mariño Cruz" />
+	<meta name="theme-color" content="#312450" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Diego Fernando Mariño Cruz | Desarrollador Full Stack" />
+	<meta property="og:description"
+		content="Desarrollo aplicaciones web modernas, responsivas y orientadas al usuario. Conoce mis proyectos." />
+	<meta property="og:image" content="images/redsocial.png" />
+	<link rel="icon"
+		href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235e42a6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3EDM%3C/text%3E%3C/svg%3E" />
 	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/custom.css" />
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
@@ -18,15 +30,19 @@
 
 <body class="is-preload">
 
+	<!-- Barra de progreso de lectura -->
+	<div id="scroll-progress" aria-hidden="true"></div>
+
 	<!-- Sidebar -->
 	<section id="sidebar">
 		<div class="inner">
-			<nav>
+			<nav aria-label="Navegación principal">
 				<ul>
-					<li><a href="#intro">¿Quien soy?</a></li>
-					<li><a href="#one">Mis Proyectos</a></li>
-					<li><a href="#two">¿Por que contactarme?</a></li>
-					<li><a href="#three">Contacto</a></li>
+					<li><a href="#intro">Inicio</a></li>
+					<li><a href="#about">Sobre mí</a></li>
+					<li><a href="#skills">Habilidades</a></li>
+					<li><a href="#projects">Proyectos</a></li>
+					<li><a href="#contact">Contacto</a></li>
 				</ul>
 			</nav>
 		</div>
@@ -38,188 +54,357 @@
 		<!-- Intro -->
 		<section id="intro" class="wrapper style1 fullscreen fade-up">
 			<div class="inner">
-				<h1>Hola, Soy Diego Fernando Mariño Cruz, <span style="color: #ffa4de;">Desarrollador FullStack</span>
-				</h1>
-				<p>Me dedico al desarrollo en múltiples tecnologías, incluyendo lenguajes como C++, C#, Java, Python,
-					JavaScript y PL/SQL, así como frameworks y herramientas como Vue3, Angular, TailwindCSS, Firebase,
-					MongoDB, Pinia. También trabajo con SQL, HTML, CSS y el manejo de APIs y REST APIs.<br />
+				<p class="eyebrow"><span class="status-dot"></span> Disponible para nuevos proyectos</p>
+				<h1>Hola, soy <span class="highlight">Diego Fernando Mariño Cruz</span></h1>
+				<p class="typed-line">
+					<span class="typed" data-words='["Desarrollador Full Stack", "Especialista en Vue.js", "Desarrollador Python y Django", "Apasionado por las interfaces modernas"]'>Desarrollador Full Stack</span><span class="cursor" aria-hidden="true">|</span>
+				</p>
+				<p class="lead">
+					Construyo aplicaciones web rápidas, responsivas y fáciles de usar, desde la interfaz hasta la base
+					de datos. Me enfoco en escribir código limpio y en crear experiencias que resuelvan problemas
+					reales.
+				</p>
 				<ul class="actions">
-					<li><a href="#one" class="button scrolly">Learn more</a></li>
+					<li><a href="#projects" class="button primary scrolly">Ver proyectos</a></li>
+					<li><a href="#contact" class="button scrolly">Contáctame</a></li>
+				</ul>
+				<ul class="icons social">
+					<li><a href="https://github.com/Difermacru" target="_blank" rel="noopener"
+							class="icon brands fa-github" title="GitHub"><span class="label">GitHub</span></a></li>
+					<li><a href="https://www.linkedin.com/in/diego-mari%C3%B1o-a2b40527a/" target="_blank"
+							rel="noopener" class="icon brands fa-linkedin-in" title="LinkedIn"><span
+								class="label">LinkedIn</span></a></li>
+					<li><a href="mailto:dfmarinoc@gmail.com" class="icon solid fa-envelope" title="Email"><span
+								class="label">Email</span></a></li>
+				</ul>
+				<ul class="stats">
+					<li><strong class="counter" data-target="7">7</strong><span>Proyectos publicados</span></li>
+					<li><strong class="counter" data-target="20" data-suffix="+">20+</strong><span>Tecnologías</span></li>
+					<li><strong class="counter" data-target="100" data-suffix="%">100%</strong><span>Diseño responsivo</span></li>
 				</ul>
 			</div>
 		</section>
 
-		<!-- APPSALONMEVN -->
-		<section id="one" class="wrapper style2 spotlights">
-
-			<section>
-				<a href="#" class="image"><img src="images/redsocial.png" alt="" data-position="center center" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>Red Social</h2>
-						<p>
-							Este proyecto corresponde a una plantilla estática inspirada en la interfaz de Facebook,
-							diseñada para replicar su estructura visual y organización de contenido. Incluye elementos
-							como barra de navegación, menú lateral, sección de publicaciones y panel de contactos.
-						</p>
-						<p>
-							Fue desarrollado utilizando HTML, CSS y Bootstrap, con enfoque en el diseño responsivo y la
-							maquetación de interfaces modernas.
-						</p>
-						<ul class="actions">
-							<li><a href="https://clon-red-social.vercel.app/" class="button">Presione
-									Aqui</a></li>
-						</ul>
-					</div>
-				</div>
-			</section>
-			<!-- GUITARR -->
-			<section>
-				<a href="#" class="image"><img src="images/GUITAR.png" alt="" data-position="top center" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>GUITARLA</h2>
-						<p>Esta sitio web es un sito de compras de guitarras, esta desarrollado con el framework VUE.js,
-							se usa HTML,CSS,JS y composition API</p>
-						<ul class="actions">
-							<li><a href="https://guitarra-vue.vercel.app/" class="button">Presione aqui</a></li>
-						</ul>
-					</div>
-				</div>
-			</section>
-			<!-- ADMNISTRADOR DE PACIENTES -->
-			<section>
-				<a href="#" class="image"><img src="images/ADMINPACIENTE.png" alt="" data-position="25% 25%" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>Administracion Pacientes</h2>
-						<p>En este sitio web se pueden registrar las mascotas y sus dueños con los sintomas de las
-							mascotas, una vez registrados aparece una card el cual tiene la opcion de editar o eliminar
-							el contenido
-							este sitio web se desarrollo con VUE.js, con tailwindCSS, el formluario se hizo con la
-							libreria de FORMKIT
-						</p>
-						<ul class="actions">
-							<li><a href="https://admin-paciente.vercel.app/" class="button">Presione Aqui</a></li>
-						</ul>
-					</div>
-				</div>
-			</section>
-
-			<!-- BEBIDAS -->
-			<section>
-				<a href="#" class="image"><img src="images/bebidas.png" alt="" data-position="25% 25%" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>Buscador de Recetas de Bebidas</h2>
-						<p>En este sitio web se pueden buscar recetas de bebidas, debes elegir el nombre del ingrediente
-							y la categoria de la bebida
-							esta sitio web fue creado con Vue.js, Pinia-Router y API´s
-
-						</p>
-						<ul class="actions">
-							<li><a href="https://bebidas-qtwy-eta.vercel.app/" class="button">Presione Aqui</a></li>
-						</ul>
-					</div>
-				</div>
-			</section>
-
-			<!-- FREELANCER HTML -->
-			<section>
-				<a href="#" class="image"><img src="images/freelancer.png" alt="" data-position="25% 25%" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>Freelancer</h2>
-						<p>Este sitio web es un ejemplo de como promocionar mi trabajo como programador y contiene un
-							formulario de contacto.
-							Este sitio fue creado con HTML,CSS, Normalize CSS, CSS Grid y flexbox.
-
-						</p>
-						<ul class="actions">
-							<li><a href="https://freelancer-diegomarino.netlify.app/" class="button">Presione Aqui</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</section>
-
-			<!-- ADMINISTRADOR DE TAREAS -->
-			<section>
-				<a href="#" class="image"><img src="images/dashboard.png" alt="" data-position="25% 25%" /></a>
-				<div class="content">
-					<div class="inner">
-						<h2>DashBoard</h2>
-						<p>
-							Este proyecto consiste en una plantilla de dashboard administrativo diseñada para simular la
-							gestión de contenido en una plataforma digital. La interfaz incluye una barra lateral de
-							navegación, un área principal de trabajo y múltiples widgets que permiten visualizar e
-							interactuar con información de forma organizada.
-
-							El dashboard cuenta con secciones como creación de nuevas entradas, visualización de
-							estadísticas (visitas, registros e ingresos) y gestión de comentarios, donde se pueden
-							realizar acciones como aprobar, eliminar o bloquear.
-						</p>
-						<p>
-							Fue desarrollado utilizando HTML, CSS, Bootstrap y Google Fonts, con un enfoque en diseño responsivo, usabilidad y estructura modular.
-						</p>
-						<ul class="actions">
-							<li><a href="https://dashboard-bootstrap-five.vercel.app" class="button">Presione Aqui</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</section>
-		</section>
-
-		<!-- Two -->
-		<section id="two" class="wrapper style3 fade-up">
+		<!-- Sobre mí -->
+		<section id="about" class="wrapper style3 fade-up">
 			<div class="inner">
-				<h2>Que puedo Aportar</h2>
-				<p>Soy una persona apasionada por el aprendizaje continuo y el desarrollo personal. Mi enfoque
-					autodidacta me ha permitido adquirir conocimientos y habilidades en diversas áreas, adaptándome con
-					facilidad a nuevos desafíos. Me caracterizo por ser colaborador, proactivo y comprometido con el
-					trabajo en equipo, valorando la sinergia y el intercambio de ideas para alcanzar objetivos comunes.
-					Cuento con una gran capacidad de adaptación al cambio, lo que me permite integrarme rápidamente a
-					distintos entornos y enfrentar con resiliencia cualquier desafío. Soy perseverante y enfocado en la
-					resolución de problemas, buscando siempre mejorar y optimizar procesos.
-					Ahora, me encuentro en una etapa de crecimiento profesional en la que quiero dar un nuevo paso en mi
-					carrera, asumiendo mayores responsabilidades y contribuyendo con mi experiencia y entusiasmo a
-					nuevos proyectos. Estoy listo para aportar valor y seguir evolucionando en un entorno dinámico y
-					desafiante.</p>
+				<h2>Sobre mí</h2>
+				<p>
+					Soy desarrollador Full Stack con un perfil autodidacta y orientado al aprendizaje continuo. He
+					construido proyectos con Vue.js, Python/Django, JavaScript y Bootstrap, y trabajo con bases de datos
+					SQL y NoSQL. Busco dar un nuevo paso en mi carrera, asumir mayores responsabilidades y aportar valor
+					en equipos que construyen productos digitales de calidad.
+				</p>
+				<div class="features">
+					<section>
+						<span class="icon solid major fa-graduation-cap"></span>
+						<h3>Aprendizaje continuo</h3>
+						<p>Aprendo nuevas tecnologías por mi cuenta y las aplico rápidamente en proyectos reales.</p>
+					</section>
+					<section>
+						<span class="icon solid major fa-users"></span>
+						<h3>Trabajo en equipo</h3>
+						<p>Colaborador y proactivo. Valoro el intercambio de ideas para alcanzar objetivos comunes.</p>
+					</section>
+					<section>
+						<span class="icon solid major fa-puzzle-piece"></span>
+						<h3>Resolución de problemas</h3>
+						<p>Perseverante y analítico. Busco siempre mejorar y optimizar los procesos.</p>
+					</section>
+					<section>
+						<span class="icon solid major fa-sync-alt"></span>
+						<h3>Adaptabilidad</h3>
+						<p>Me integro con rapidez a nuevos entornos y enfrento los desafíos con resiliencia.</p>
+					</section>
+				</div>
 			</div>
 		</section>
 
-		<!-- Three -->
-		<section id="three" class="wrapper style1 fade-up">
+		<!-- Habilidades -->
+		<section id="skills" class="wrapper style2 fade-up">
 			<div class="inner">
-				<div class="split style1">
-					<section>
-						<ul class="contact">
-							<li>
-								<h3>Direccion</h3>
-								<span>Ritoque<br />
-									Ñuñoa<br />
-									Chile</span>
-							</li>
-							<li>
-								<h3>Email</h3>
-								<a href="#">dfmarinoc@gmail.com</a>
-							</li>
-							<li>
-								<h3>Telefono</h3>
-								<span>+56 9 951016426</span>
-							</li>
-							<li>
-								<h3>LinkedIn</h3>
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/diego-mari%C3%B1o-a2b40527a/"
-											class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a>
-									</li>
-								</ul>
+				<h2>Habilidades técnicas</h2>
+				<p>Tecnologías y herramientas con las que trabajo a diario.</p>
+				<div class="skill-groups">
+					<div class="skill-group reveal">
+						<h3><span class="icon solid fa-desktop"></span> Frontend</h3>
+						<ul class="chips">
+							<li>HTML5</li>
+							<li>CSS3</li>
+							<li>JavaScript</li>
+							<li>Vue 3</li>
+							<li>Angular</li>
+							<li>Pinia</li>
+							<li>Vue Router</li>
+							<li>TailwindCSS</li>
+							<li>Bootstrap</li>
+						</ul>
+					</div>
+					<div class="skill-group reveal">
+						<h3><span class="icon solid fa-server"></span> Backend</h3>
+						<ul class="chips">
+							<li>Python</li>
+							<li>Django</li>
+							<li>Java</li>
+							<li>C#</li>
+							<li>C++</li>
+							<li>REST APIs</li>
+						</ul>
+					</div>
+					<div class="skill-group reveal">
+						<h3><span class="icon solid fa-database"></span> Bases de datos</h3>
+						<ul class="chips">
+							<li>SQL</li>
+							<li>PL/SQL</li>
+							<li>MongoDB</li>
+							<li>Firebase</li>
+							<li>SQLite</li>
+						</ul>
+					</div>
+					<div class="skill-group reveal">
+						<h3><span class="icon solid fa-tools"></span> Herramientas</h3>
+						<ul class="chips">
+							<li>Git</li>
+							<li>GitHub</li>
+							<li>Vercel</li>
+							<li>Netlify</li>
+							<li>Render</li>
+							<li>FormKit</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Proyectos -->
+		<section id="projects" class="wrapper style2 spotlights">
+
+			<!-- Red social -->
+			<section>
+				<a href="https://clon-red-social.vercel.app/" target="_blank" rel="noopener" class="image"><img
+						src="images/redsocial.png" alt="Captura del clon de red social" data-position="center center" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 01</span>
+						<h2>Clon de red social</h2>
+						<p>
+							Plantilla estática inspirada en la interfaz de Facebook. Replica su estructura visual con
+							barra de navegación, menú lateral, sección de publicaciones y panel de contactos, con un
+							enfoque en el diseño responsivo y la maquetación de interfaces modernas.
+						</p>
+						<ul class="tags">
+							<li>HTML</li>
+							<li>CSS</li>
+							<li>Bootstrap</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://clon-red-social.vercel.app/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- GuitarLA -->
+			<section>
+				<a href="https://guitarra-vue.vercel.app/" target="_blank" rel="noopener" class="image"><img
+						src="images/GUITAR.png" alt="Captura de la tienda GuitarLA" data-position="top center" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 02</span>
+						<h2>GuitarLA</h2>
+						<p>
+							Tienda en línea de guitarras desarrollada con Vue.js y la Composition API, con una interfaz
+							de compra clara, componentes reutilizables y diseño responsivo.
+						</p>
+						<ul class="tags">
+							<li>Vue.js</li>
+							<li>Composition API</li>
+							<li>JavaScript</li>
+							<li>CSS</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://guitarra-vue.vercel.app/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Administración de pacientes -->
+			<section>
+				<a href="https://admin-paciente.vercel.app/" target="_blank" rel="noopener" class="image"><img
+						src="images/ADMINPACIENTE.png" alt="Captura del administrador de pacientes veterinarios"
+						data-position="25% 25%" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 03</span>
+						<h2>Administración de pacientes</h2>
+						<p>
+							Aplicación para veterinarias que registra mascotas, sus dueños y sus síntomas. Cada paciente
+							se muestra en una tarjeta que se puede editar o eliminar. El formulario se construyó con la
+							librería FormKit, con validaciones incluidas.
+						</p>
+						<ul class="tags">
+							<li>Vue.js</li>
+							<li>TailwindCSS</li>
+							<li>FormKit</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://admin-paciente.vercel.app/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Bebidas -->
+			<section>
+				<a href="https://bebidas-qtwy-eta.vercel.app/" target="_blank" rel="noopener" class="image"><img
+						src="images/bebidas.png" alt="Captura del buscador de recetas de bebidas"
+						data-position="25% 25%" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 04</span>
+						<h2>Buscador de recetas de bebidas</h2>
+						<p>
+							Buscador de recetas que filtra por ingrediente y categoría consumiendo una API externa.
+							Gestiona el estado global con Pinia y la navegación con Vue Router.
+						</p>
+						<ul class="tags">
+							<li>Vue.js</li>
+							<li>Pinia</li>
+							<li>Vue Router</li>
+							<li>REST API</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://bebidas-qtwy-eta.vercel.app/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Planificador de tareas -->
+			<section>
+				<a href="https://tareas-32vn.onrender.com/" target="_blank" rel="noopener" class="image"><img
+						src="images/python.png" alt="Captura del planificador de tareas en Django"
+						data-position="25% 25%" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 05</span>
+						<h2>Planificador de tareas</h2>
+						<p>
+							Aplicación web para registrar, editar, eliminar y buscar tareas personales. Incluye
+							autenticación de usuarios, filtrado de tareas pendientes y panel de administración.
+						</p>
+						<ul class="tags">
+							<li>Python</li>
+							<li>Django</li>
+							<li>SQLite</li>
+							<li>HTML</li>
+							<li>CSS</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://tareas-32vn.onrender.com/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Freelancer -->
+			<section>
+				<a href="https://freelancer-diegomarino.netlify.app/" target="_blank" rel="noopener"
+					class="image"><img src="images/freelancer.png" alt="Captura del sitio Freelancer"
+						data-position="25% 25%" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 06</span>
+						<h2>Sitio Freelancer</h2>
+						<p>
+							Landing page para promocionar servicios como programador freelance, con formulario de
+							contacto. Maquetada desde cero con CSS Grid y Flexbox.
+						</p>
+						<ul class="tags">
+							<li>HTML</li>
+							<li>CSS Grid</li>
+							<li>Flexbox</li>
+							<li>Normalize.css</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://freelancer-diegomarino.netlify.app/" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Dashboard -->
+			<section>
+				<a href="https://dashboard-bootstrap-five.vercel.app" target="_blank" rel="noopener"
+					class="image"><img src="images/dashboard.png" alt="Captura del dashboard administrativo"
+						data-position="25% 25%" /></a>
+				<div class="content">
+					<div class="inner">
+						<span class="project-number">Proyecto 07</span>
+						<h2>Dashboard administrativo</h2>
+						<p>
+							Panel de administración que simula la gestión de contenido de una plataforma digital.
+							Incluye creación de entradas, estadísticas de visitas, registros e ingresos, y moderación
+							de comentarios (aprobar, eliminar o bloquear), con una estructura modular y responsiva.
+						</p>
+						<ul class="tags">
+							<li>HTML</li>
+							<li>CSS</li>
+							<li>Bootstrap</li>
+							<li>Google Fonts</li>
+						</ul>
+						<ul class="actions">
+							<li><a href="https://dashboard-bootstrap-five.vercel.app" target="_blank" rel="noopener"
+									class="button">Ver demo</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+		</section>
+
+		<!-- Contacto -->
+		<section id="contact" class="wrapper style1 fade-up">
+			<div class="inner">
+				<h2>Hablemos</h2>
+				<p>¿Tienes un proyecto, una vacante o una idea? Escríbeme y te responderé lo antes posible.</p>
+				<ul class="actions">
+					<li><a href="mailto:dfmarinoc@gmail.com" class="button primary icon solid fa-envelope">Enviar un
+							email</a></li>
+					<li><button type="button" class="button icon solid fa-copy" id="copy-email"
+							data-email="dfmarinoc@gmail.com">Copiar email</button></li>
+				</ul>
+				<ul class="contact contact-grid">
+					<li>
+						<h3>Ubicación</h3>
+						<span>Ñuñoa, Santiago de Chile</span>
+					</li>
+					<li>
+						<h3>Email</h3>
+						<a href="mailto:dfmarinoc@gmail.com">dfmarinoc@gmail.com</a>
+					</li>
+					<li>
+						<h3>Teléfono</h3>
+						<a href="tel:+56951016426">+56 9 5101 6426</a>
+					</li>
+					<li>
+						<h3>Redes</h3>
+						<ul class="icons">
+							<li><a href="https://www.linkedin.com/in/diego-mari%C3%B1o-a2b40527a/" target="_blank"
+									rel="noopener" class="icon brands fa-linkedin-in" title="LinkedIn"><span
+										class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/Difermacru" target="_blank" rel="noopener"
+									class="icon brands fa-github" title="GitHub"><span class="label">GitHub</span></a>
 							</li>
 						</ul>
-					</section>
-				</div>
+					</li>
+				</ul>
 			</div>
 		</section>
 
@@ -229,10 +414,18 @@
 	<footer id="footer" class="wrapper style1-alt">
 		<div class="inner">
 			<ul class="menu">
-				<li>&copy; Untitled. All rights reserved.</li>
+				<li>&copy; <span id="year">2026</span> Diego Fernando Mariño Cruz. Todos los derechos reservados.</li>
+				<li>Diseño base: <a href="https://html5up.net" target="_blank" rel="noopener">HTML5 UP</a></li>
 			</ul>
 		</div>
 	</footer>
+
+	<!-- Botón volver arriba -->
+	<a href="#intro" id="back-to-top" class="scrolly" aria-label="Volver arriba"><span
+			class="icon solid fa-arrow-up"></span></a>
+
+	<!-- Aviso de email copiado -->
+	<div id="toast" role="status" aria-live="polite"></div>
 
 	<!-- Scripts -->
 	<script src="assets/js/jquery.min.js"></script>
@@ -242,6 +435,7 @@
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
+	<script src="assets/js/custom.js"></script>
 
 </body>
 
